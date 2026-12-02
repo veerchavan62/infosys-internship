@@ -1,0 +1,45 @@
+# Environment & Secrets (never commit API keys or secrets)
+.env
+*.env
+!.env.example
+**/.env
+!**/.env.example
+
+# Python Virtual Environments & Cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Vite Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+*.log
+npm-debug.log*
+
+# Runtime Databases & Persistent Vector/Media Storage
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/safevision.db*
+
+# Large Model Weights & Test PDFs
+*.pt
+*.onnx
+test_ins.pdf
+test_sum.pdf
+Milestone1_presentation.pdf
+construction-ppe.ndjson
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
